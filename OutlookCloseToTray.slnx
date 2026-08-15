@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug" />
+		<BuildType Name="Release" />
+		<BuildType Name="MinSizeRel" />
+		<BuildType Name="RelWithDebInfo" />
+		<Platform Name="x64" />
+	</Configurations>
+	<Project Path="build\ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="9a34af99-328b-38bd-b394-8dcc2556bb5d" DefaultStartup="true">
+		<BuildDependency Project="build\OutlookCloseToTray.vcxproj" />
+		<BuildDependency Project="build\OutlookCloseToTrayComTests.vcxproj" />
+		<BuildDependency Project="build\OutlookCloseToTrayTests.vcxproj" />
+		<BuildDependency Project="build\OutlookCloseToTrayTrayMenuTests.vcxproj" />
+		<BuildDependency Project="build\OutlookCloseToTrayWindowPlacementTests.vcxproj" />
+		<BuildDependency Project="build\ZERO_CHECK.vcxproj" />
+		<Build Solution="Debug|*" Project="false" />
+		<Build Solution="Release|*" Project="false" />
+		<Build Solution="MinSizeRel|*" Project="false" />
+		<Build Solution="RelWithDebInfo|*" Project="false" />
+	</Project>
+	<Project Path="build\OutlookCloseToTray.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4ae30408-0d61-32c2-8a05-f9bdba3ce29e">
+		<BuildDependency Project="build\ZERO_CHECK.vcxproj" />
+	</Project>
+	<Project Path="build\OutlookCloseToTrayComTests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7ab7b450-664d-3d1e-990b-2342e1d22b6b">
+		<BuildDependency Project="build\ZERO_CHECK.vcxproj" />
+	</Project>
+	<Project Path="build\OutlookCloseToTrayTests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8f486457-38ac-3393-8294-3a989502a772">
+		<BuildDependency Project="build\ZERO_CHECK.vcxproj" />
+	</Project>
+	<Project Path="build\OutlookCloseToTrayTrayMenuTests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="726d6306-a99f-3f9d-ba65-4f3fadaf21a8">
+		<BuildDependency Project="build\ZERO_CHECK.vcxproj" />
+	</Project>
+	<Project Path="build\OutlookCloseToTrayWindowPlacementTests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="44013d5a-6981-3451-bbd2-63cc57a836b7">
+		<BuildDependency Project="build\ZERO_CHECK.vcxproj" />
+	</Project>
+	<Project Path="build\RUN_TESTS.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="33c77b77-772f-3922-b31a-0a1d11119b56">
+		<BuildDependency Project="build\ZERO_CHECK.vcxproj" />
+		<Build Solution="Debug|*" Project="false" />
+		<Build Solution="Release|*" Project="false" />
+		<Build Solution="MinSizeRel|*" Project="false" />
+		<Build Solution="RelWithDebInfo|*" Project="false" />
+	</Project>
+	<Project Path="build\ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7d0e0f3f-4214-3df4-85d2-fc0525c76091" />
+</Solution>

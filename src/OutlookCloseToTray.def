@@ -1,0 +1,5 @@
+LIBRARY "OutlookCloseToTray"
+
+EXPORTS
+    DllCanUnloadNow PRIVATE
+    DllGetClassObject PRIVATE
